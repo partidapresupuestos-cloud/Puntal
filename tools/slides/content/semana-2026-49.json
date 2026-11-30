@@ -1,0 +1,87 @@
+{
+ "semana": "2026-49",
+ "carruseles": {
+  "1-termo-dictado": [
+   {
+    "center": false,
+    "html": "<div class=\"eb\">Dictar partidas · Fontanería</div><h1>Termo roto en diciembre: <em>presupuesto en la visita</em></h1><p>Lo dices delante del termo y sales con el presupuesto hecho.</p><div class=\"phone\"><img src=\"img/phone-dictar.png\"></div>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"eb\">Dilo así</div><h2>“Un termo eléctrico, dos llaves de corte, tres metros de multicapa de 16 y <em>el desmontaje del aparato</em>, en la galería”</h2><p>Cantidad + qué + dónde. Separado por comas.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"eb\">Lo que sale</div><div class=\"calc\"><div><span>→ 1 ud · Instalación de termo eléctrico hasta 100 L</span></div><div><span>→ 2 ud · Llave de corte de 1/2&quot; empotrada</span></div><div><span>→ 3 m · Multicapa Ø16 mm empotrada</span></div><div><span>→ 1 ud · Desmontaje de aparato</span></div></div><p>Cada una con su zona, <b>Galería</b>. Las revisas antes de añadirlas.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"eb\">Lo que se olvida</div><h2>Tres cosas que <em>no regalar</em></h2><ul><li>El <b>desmontaje</b> y la retirada del viejo.</li><li>Las <b>llaves de corte</b> si las que hay no cierran.</li><li>El <b>aislamiento</b> de la tubería de agua caliente.</li></ul>"
+   },
+   {
+    "center": false,
+    "html": "<div class=\"eb\">Precio de la semana · orientativo</div>\n<table class=\"tbl\"><tr><td class=\"c\">FO-018</td><td>Instalación de termo eléctrico hasta 100 L (sin aparato)</td><td class=\"n\">160,00</td></tr>\n<tr><td class=\"c\">FO-012</td><td>Llave de corte de 1/2&quot; empotrada</td><td class=\"n\">28,00</td></tr>\n<tr><td class=\"c\">FO-022</td><td>Desmontaje de aparato sanitario</td><td class=\"n\">30,00</td></tr></table>\n<h2>Instalar un termo: <em>¿160 € o cuánto?</em></h2><p>¿Cuánto cobras tú en tu zona? <b>Cuéntalo en comentarios.</b></p>"
+   },
+   {
+    "center": false,
+    "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Pruébalo en la próxima avería</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Botón Dictar abajo en el editor. Si el móvil no deja dictar, lo escribes.</span></div>\n<p>¿Eres fontanero? Pide gratis los <b>precios y plantillas de fontanería</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"
+   }
+  ],
+  "2-croquis-cuadro": [
+   {
+    "center": false,
+    "html": "<div class=\"eb\">Croquis · Electricistas</div><h1>Cambio de cuadro: <em>4 cosas que dibujar</em> antes de dar precio</h1><p>Para no volver a la vivienda a mirar.</p><div class=\"phone\"><img src=\"img/phone-croquis.png\"></div>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">01</div><h2>Los circuitos que hay</h2><p>Cuenta los magnetotérmicos y apunta qué alimenta cada uno. Así sabes si el nuevo es de <b>5 o de 9 circuitos</b>.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">02</div><h2>Lo que protege</h2><p>¿Hay diferencial? ¿Cuántos? ¿Protector de sobretensiones? Lo que falte es <b>partida aparte</b>.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">03</div><h2>La tierra, <em>medida</em></h2><p>Si no hay tierra o no da buen valor, apúntalo en el croquis: la <b>pica</b> cambia el presupuesto.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">04</div><h2>Dónde va el nuevo</h2><p>Mismo hueco o hay que ampliar. Y si llega la <b>derivación</b> con la sección que toca.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"eb\">En Puntal</div><h2>El croquis, <em>en el presupuesto</em></h2><ul><li>Dibujas con el dedo y escribes las <b>medidas y notas</b>.</li><li>O anotas una <b>foto</b> del cuadro con flechas.</li><li>Sale al final del documento.</li><li>Botón <b>Croquis</b>, abajo en el editor.</li></ul>"
+   },
+   {
+    "center": false,
+    "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Guárdalo para el próximo cuadro</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Gratis, en el móvil y sin conexión.</span></div>\n<p>¿Eres electricista? Pide gratis los <b>precios y plantillas de electricidad</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"
+   }
+  ],
+  "3-firma": [
+   {
+    "center": false,
+    "html": "<div class=\"eb\">Cerrar el trabajo</div><h1>Que te lo firme <em>antes de irte</em></h1><p>Un presupuesto firmado en la visita no se queda en “ya te digo”.</p><div class=\"big\">1</div><p>visita, presupuesto y firma</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">01</div><h2>Enséñalo en el móvil</h2><p>Capítulos claros, lo que <b>incluye</b> y lo que <b>no</b>. Si dudas, quita las mediciones y deja el resumen.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">02</div><h2>Resuelve las dudas <em>ahí mismo</em></h2><p>¿Cambia algo? Lo tocas, se recalcula el total y vuelves a enseñarlo.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">03</div><h2>Firma con el dedo</h2><p>En la pantalla del móvil. El presupuesto queda <b>aceptado, con su fecha</b> y el nombre de quien firma.</p>"
+   },
+   {
+    "center": true,
+    "html": "<div class=\"big\">04</div><h2>El PDF, <em>por WhatsApp</em></h2><p>Con su firma y la tuya. Si le pones fecha de inicio, la obra sale en <b>Próximas obras</b>.</p>"
+   },
+   {
+    "center": false,
+    "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Pruébalo esta semana</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Firma del cliente en la pestaña Documento.</span></div>\n<p>Pide los <b>precios y plantillas de tu oficio</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"
+   }
+  ]
+ }
+}
