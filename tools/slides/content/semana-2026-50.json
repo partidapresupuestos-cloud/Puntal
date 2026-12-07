@@ -1,0 +1,30 @@
+{
+ "semana": "2026-50",
+ "carruseles": {
+  "1-dictar-led": [
+   {"center": false, "html": "<div class=\"eb\">Dictar partidas · Electricistas</div><h1>Local a LED antes de Navidad: <em>presupuesto en la visita</em></h1><p>Lo dices mirando al techo y sales con las partidas hechas.</p><div class=\"phone\"><img src=\"img/phone-dictar.png\"></div>"},
+   {"center": true, "html": "<div class=\"eb\">Dilo así</div><h2>“Doce downlights en el local, cuatro estancas en el trastero, dos detectores en el aseo y <em>diez metros de línea de alumbrado</em>”</h2><p>Cantidad + qué + dónde. Separado por comas.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que sale</div><div class=\"calc\"><div><span>→ 12 ud · Downlight LED 18 W</span></div><div><span>→ 4 ud · Luminaria estanca LED 1200 mm</span></div><div><span>→ 2 ud · Detector de movimiento en techo</span></div><div><span>→ 10 m · Línea 3×1,5 mm² de alumbrado</span></div></div><p>Cada una con su zona: <b>Local, Trastero, Aseo</b>. Las revisas antes de añadirlas.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que se olvida</div><h2>Tres cosas que <em>no regalar</em></h2><ul><li>El <b>desmontaje</b> de las pantallas viejas y su retirada.</li><li>Las <b>cajas de registro</b> nuevas si cambias el reparto.</li><li>Los <b>huecos</b> en el falso techo y el remate.</li></ul>"},
+   {"center": false, "html": "<div class=\"eb\">Precio de la semana · orientativo</div>\n<table class=\"tbl\"><tr><td class=\"c\">EL-019</td><td>Downlight LED 18 W, suministro y colocación</td><td class=\"n\">32,00</td></tr>\n<tr><td class=\"c\">EL-020</td><td>Luminaria estanca LED 1200 mm, suministro y colocación</td><td class=\"n\">55,00</td></tr>\n<tr><td class=\"c\">EL-021</td><td>Detector de movimiento empotrado en techo</td><td class=\"n\">48,00</td></tr></table>\n<h2>Un downlight puesto: <em>¿32 € o cuánto?</em></h2><p>¿Cuánto cobras tú en tu zona? <b>Cuéntalo en comentarios.</b></p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Pruébalo en la próxima visita</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Botón Dictar abajo en el editor. Si el móvil no deja dictar, lo escribes.</span></div>\n<p>¿Eres electricista? Pide gratis los <b>precios y plantillas de electricidad</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "2-croquis-techo": [
+   {"center": false, "html": "<div class=\"eb\">Croquis · Electricistas</div><h1>Iluminación nueva: <em>4 cosas que dibujar</em> antes de dar precio</h1><p>Para que el reparto no se decida en la obra.</p><div class=\"phone\"><img src=\"img/phone-croquis.png\"></div>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>Las medidas del techo</h2><p>Largo y ancho, y si hay <b>falso techo</b> o es forjado. Cambia la partida y el tiempo.</p>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>Dónde va <em>cada punto</em></h2><p>Un círculo por luminaria. Contarlos en el dibujo es más fiable que de memoria: <b>6 × 18 W</b>, no “unos cuantos”.</p>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Interruptores y circuitos</h2><p>Dónde se enciende, si es <b>conmutado</b> y si va todo en un circuito o en dos.</p>"},
+   {"center": true, "html": "<div class=\"big\">04</div><h2>Lo que <em>se quita</em></h2><p>Pantallas, focos viejos, cableado que no sirve. El <b>desmontaje</b> es partida, no un favor.</p>"},
+   {"center": true, "html": "<div class=\"eb\">En Puntal</div><h2>El croquis, <em>en el presupuesto</em></h2><ul><li>Dibujas con el dedo y escribes las <b>medidas y notas</b>.</li><li>O anotas una <b>foto</b> del techo con flechas.</li><li>Sale al final del documento.</li><li>Botón <b>Croquis</b>, abajo en el editor.</li></ul>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Guárdalo para la próxima iluminación</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Gratis, en el móvil y sin conexión.</span></div>\n<p>¿Eres electricista? Pide gratis los <b>precios y plantillas de electricidad</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "3-calculadoras": [
+   {"center": false, "html": "<div class=\"eb\">Calculadoras · Orientativas</div><h1>Tres cuentas que haces <em>en cada visita</em></h1><p>Sección de cable, potencia del aire y diámetro de tubería. En el móvil, sin tablas.</p><div class=\"big\">3</div><p>calculadoras gratis en Puntal y en la web</p>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>Sección de cable <em>por caída de tensión</em></h2><div class=\"calc\"><div><span>7.360 W · monofásico · 25 m · 3 %</span></div><div><span>→ 32 A · mínimo 4,83 mm²</span></div><div><span>→ comercial: 6 mm² (caída 2,42 %)</span></div></div>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>Potencia de <em>climatización</em></h2><div class=\"calc\"><div><span>25 m² · estancia normal (100 W/m²)</span></div><div><span>→ 2,5 kW · ≈ 2.150 frig/h</span></div><div><span>→ equipo orientativo: 2,5 kW</span></div></div>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Diámetro de <em>tubería de agua</em></h2><div class=\"calc\"><div><span>Lavabo + ducha + inodoro · 1,5 m/s</span></div><div><span>→ 0,28 l/s con simultaneidad</span></div><div><span>→ multicapa 20 × 2 · cobre 18 × 1</span></div></div>"},
+   {"center": true, "html": "<div class=\"eb\">Ojo</div><h2>Son <em>orientativas</em></h2><p>Sirven para dar precio en la visita. No sustituyen al cálculo del proyecto ni a comprobar el <b>REBT</b> o el <b>CTE</b>: intensidad admisible, protecciones y secciones mínimas.</p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Guárdalo para la próxima visita</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>En la app, pestaña Calculadoras. Y sin instalar, en la web: /calculadoras/</span></div>\n<p>Pide los <b>precios y plantillas de tu oficio</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ]
+ }
+}
