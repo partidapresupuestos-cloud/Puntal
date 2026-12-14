@@ -1,0 +1,30 @@
+{
+ "semana": "2026-51",
+ "carruseles": {
+  "1-dictar-calentador": [
+   {"center": false, "html": "<div class=\"eb\">Dictar partidas · Fontaneros</div><h1>El calentador no enciende: <em>presupuesto en la visita</em></h1><p>Lo dices delante del aparato y sales con las partidas hechas.</p><div class=\"phone\"><img src=\"img/phone-dictar.png\"></div>"},
+   {"center": true, "html": "<div class=\"eb\">Dilo así</div><h2>“Un calentador de gas estanco, dos llaves de corte, tres metros de multicapa de 16 y <em>tres de aislamiento</em>, en la galería”</h2><p>Cantidad + qué + dónde. Separado por comas.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que sale</div><div class=\"calc\"><div><span>→ 1 ud · Calentador de gas estanco</span></div><div><span>→ 2 ud · Llave de corte de 1/2\"</span></div><div><span>→ 3 m · Multicapa Ø16 empotrada</span></div><div><span>→ 3 m · Aislamiento de agua caliente</span></div></div><p>Todas con su zona: <b>Galería</b>. Las revisas antes de añadirlas.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que se olvida</div><h2>Tres cosas que <em>no regalar</em></h2><ul><li>Retirar el <b>aparato viejo</b> y llevarlo al punto limpio.</li><li>Adaptar la <b>salida de humos</b> si el nuevo no coincide.</li><li>La <b>prueba</b> de funcionamiento y estanqueidad del gas.</li></ul>"},
+   {"center": false, "html": "<div class=\"eb\">Precio de la semana · orientativo</div>\n<table class=\"tbl\"><tr><td class=\"c\">FO-019</td><td>Instalación de calentador de gas estanco (sin aparato)</td><td class=\"n\">220,00</td></tr>\n<tr><td class=\"c\">FO-012</td><td>Llave de corte de 1/2\" empotrada</td><td class=\"n\">28,00</td></tr>\n<tr><td class=\"c\">FO-004</td><td>Aislamiento para tubería de agua caliente (m)</td><td class=\"n\">4,50</td></tr></table>\n<h2>Instalar un calentador: <em>¿220 € o cuánto?</em></h2><p>¿Cuánto cobras tú en tu zona? <b>Cuéntalo en comentarios.</b></p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Pruébalo en el próximo aviso</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Botón Dictar abajo en el editor. Si el móvil no deja dictar, lo escribes.</span></div>\n<p>¿Eres fontanero? Pide gratis los <b>precios y plantillas de fontanería</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "2-croquis-fuga": [
+   {"center": false, "html": "<div class=\"eb\">Croquis · Fontaneros</div><h1>Fuga encontrada: <em>4 cosas que dibujar</em> antes de dar precio</h1><p>Para el presupuesto, para el seguro y para la próxima vez.</p><div class=\"phone\"><img src=\"img/phone-croquis.png\"></div>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>La estancia y <em>sus medidas</em></h2><p>Baño, cocina o galería, con largo y ancho. Lo que haya que levantar para reparar se mide aquí.</p>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>Por dónde va <em>la tubería</em></h2><p>Aunque sea aproximado: <b>desde la llave de paso</b> hasta el punto. Evita picar de más.</p>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Dónde estaba <em>la fuga</em></h2><p>Una X y la distancia a una referencia fija: <b>“1,20 m desde la esquina, bajo el plato”</b>.</p>"},
+   {"center": true, "html": "<div class=\"big\">04</div><h2>Lo que hay que <em>romper y reponer</em></h2><p>Alicatado, solado, falso techo. Si lo repone otro gremio, apúntalo: <b>no es parte de tu partida</b>.</p>"},
+   {"center": true, "html": "<div class=\"eb\">En Puntal</div><h2>El croquis, <em>en el presupuesto</em></h2><ul><li>Dibujas con el dedo y escribes <b>medidas y notas</b>.</li><li>O anotas una <b>foto</b> de la obra con flechas.</li><li>Sale al final del documento.</li><li>Botón <b>Croquis</b>, abajo en el editor.</li></ul>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Guárdalo para la próxima fuga</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Gratis, en el móvil y sin conexión.</span></div>\n<p>¿Eres fontanero? Pide gratis los <b>precios y plantillas de fontanería</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "3-catalan": [
+   {"center": false, "html": "<div class=\"eb\">Documento en catalán</div><h1>¿El cliente lo quiere <em>en catalán?</em></h1><p>El mismo presupuesto, cambiando un desplegable.</p><div class=\"phone\"><img src=\"img/phone-catala.png\"></div>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>Haces el presupuesto <em>como siempre</em></h2><p>Dictado, con plantillas de trabajo o partida a partida. En castellano.</p>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>Documento → <em>Idioma: Català</em></h2><p>Cambian las cabeceras y los totales: <b>Pressupost, Client, Codi, Amidament, Total del pressupost</b>.</p>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Las descripciones, <em>como las tengas</em></h2><p>Las partidas salen con el texto de tu banco de precios. Si las quieres en catalán, las <b>cambias una vez</b> y se quedan guardadas.</p>"},
+   {"center": true, "html": "<div class=\"big\">04</div><h2>Y vuelves a castellano <em>cuando quieras</em></h2><p>Es el mismo presupuesto: no hay que duplicarlo ni rehacerlo.</p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Guárdalo para el próximo cliente</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>En la app, pestaña Documento.</span></div>\n<p>Pide los <b>precios y plantillas de tu oficio</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ]
+ }
+}
