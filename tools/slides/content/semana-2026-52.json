@@ -1,0 +1,30 @@
+{
+ "semana": "2026-52",
+ "carruseles": {
+  "1-dictar-bano": [
+   {"center": false, "html": "<div class=\"eb\">Dictar partidas · Fontaneros</div><h1>“¿Cuánto me cobrarías por el baño?” <em>Dilo en voz alta</em></h1><p>Te lo preguntan en la comida de Navidad. Sales con las partidas hechas.</p><div class=\"phone\"><img src=\"img/phone-dictar-bano.png\"></div>"},
+   {"center": true, "html": "<div class=\"eb\">Dilo así</div><h2>“Un plato de ducha, un punto de agua para ducha, un lavabo con grifería y <em>la colocación de un inodoro</em>, en el baño”</h2><p>Cantidad + qué + dónde. Separado por comas.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que sale</div><div class=\"calc\"><div><span>→ 1 ud · Colocación de plato de ducha</span></div><div><span>→ 1 ud · Punto de agua para ducha</span></div><div><span>→ 1 ud · Lavabo con grifería</span></div><div><span>→ 1 ud · Colocación de inodoro</span></div></div><p>Todas con su zona: <b>Baño</b>. Las revisas antes de añadirlas.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que se olvida</div><h2>Tres cosas que <em>no regalar</em></h2><ul><li>El <b>desmontaje</b> de los sanitarios viejos.</li><li>Las <b>llaves de corte</b> nuevas del baño.</li><li>El <b>desagüe</b>, si el plato no cae donde estaba la bañera.</li></ul>"},
+   {"center": false, "html": "<div class=\"eb\">Precio de la semana · orientativo</div>\n<table class=\"tbl\"><tr><td class=\"c\">FO-009</td><td>Punto de agua fría y caliente para ducha</td><td class=\"n\">95,00</td></tr>\n<tr><td class=\"c\">FO-015</td><td>Colocación de lavabo con grifería (sin aparatos)</td><td class=\"n\">85,00</td></tr>\n<tr><td class=\"c\">FO-022</td><td>Desmontaje de aparato sanitario</td><td class=\"n\">30,00</td></tr></table>\n<h2>El punto de agua de la ducha: <em>¿95 € o cuánto?</em></h2><p>¿Cuánto cobras tú en tu zona? <b>Cuéntalo en comentarios.</b></p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Pruébalo en la próxima visita</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Botón Dictar abajo en el editor. Si el móvil no deja dictar, lo escribes.</span></div>\n<p>¿Eres fontanero? Pide gratis los <b>precios y plantillas de fontanería</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "2-croquis-conductos": [
+   {"center": false, "html": "<div class=\"eb\">Croquis · Frigoristas</div><h1>Aire por conductos: <em>4 cosas que dibujar</em> antes de dar precio</h1><p>En la visita, con medidas. No de memoria.</p><div class=\"phone\"><img src=\"img/phone-croquis.png\"></div>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>Dónde va <em>la máquina</em></h2><p>Falso techo del baño o del pasillo, con su <b>registro</b> para el mantenimiento. Apunta la altura libre.</p>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>Por dónde va <em>el conducto</em></h2><p>El recorrido y los metros. Con eso sacas los <b>m² de conducto</b> sin volver a medir.</p>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Una marca <em>por rejilla</em></h2><p>Impulsión en cada estancia y <b>dónde va el retorno</b>. Las cuentas en el dibujo.</p>"},
+   {"center": true, "html": "<div class=\"big\">04</div><h2>Desagüe y <em>unidad exterior</em></h2><p>Si el condensado no cae por gravedad, <b>bomba de condensados</b>. Y dónde va la exterior, con la distancia.</p>"},
+   {"center": true, "html": "<div class=\"eb\">En Puntal</div><h2>El croquis, <em>en el presupuesto</em></h2><ul><li>Dibujas con el dedo y escribes <b>medidas y notas</b>.</li><li>O anotas una <b>foto</b> del techo con flechas.</li><li>Sale al final del documento.</li><li>Botón <b>Croquis</b>, abajo en el editor.</li></ul>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Guárdalo para la próxima visita</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Gratis, en el móvil y sin conexión.</span></div>\n<p>¿Eres frigorista? Pide gratis los <b>precios y plantillas de climatización</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "3-precios-2027": [
+   {"center": false, "html": "<div class=\"eb\">Precios 2027</div><h1>¿Subes precios en enero? <em>No los toques uno a uno</em></h1><p>Un porcentaje, y el banco entero al día.</p><div class=\"phone\"><img src=\"img/phone-ajuste.png\"></div>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>Banco de precios → <em>Ajustar mis precios</em></h2><p>Escribes el porcentaje: <b>4</b> para subir, <b>-3</b> para bajar.</p>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>Todo, o <em>solo una categoría</em></h2><p>Si solo ha subido el material de fontanería, <b>solo Fontanería</b>. Lo demás se queda igual.</p>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Confirmas y, si te pasas, <em>deshacer</em></h2><p>Puedes deshacer el último ajuste con un toque.</p>"},
+   {"center": true, "html": "<div class=\"big\">04</div><h2>Las plantillas de trabajo <em>se actualizan solas</em></h2><p>El baño, el split o el cuadro salen ya con los precios nuevos. En enero, Puntal te recuerda revisarlos.</p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Guárdalo para el 2 de enero</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Los precios que trae son orientativos: pon siempre los tuyos.</span></div>\n<p>Pide los <b>precios y plantillas de tu oficio</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ]
+ }
+}
