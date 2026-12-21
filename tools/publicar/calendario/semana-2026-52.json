@@ -1,0 +1,36 @@
+{
+ "semana": "2026-52",
+ "nota": "Solo Instagram. Lo que va por Metricool (reels del 22 y el 26, carrusel del 23) no se repite aquí.",
+ "publicaciones": [
+  {
+   "id": "s52-carrusel3-precios-2027",
+   "fecha": "2026-12-24T12:30:00+01:00",
+   "tipo": "carrusel",
+   "media": ["media/s52/3-precios-2027-01.jpg", "media/s52/3-precios-2027-02.jpg", "media/s52/3-precios-2027-03.jpg", "media/s52/3-precios-2027-04.jpg", "media/s52/3-precios-2027-05.jpg", "media/s52/3-precios-2027-06.jpg"],
+   "texto": "¿Subes precios en enero? No los toques uno a uno 📈\n\nBanco de precios → Ajustar mis precios: un porcentaje para todo o solo para una categoría, y deshacer si te pasas. Las plantillas de trabajo se actualizan solas.\n\n¿Los subes cada año o los dejas igual? 👇\n\nGuárdalo para el 2 de enero. Gratis, enlace en la bio. Pide los precios y plantillas de tu oficio en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/guias/\n\n#electricista #fontanero #frigorista #presupuestos #autonomos"
+  },
+  {
+   "id": "s52-reel3-terraza-dictado",
+   "fecha": "2026-12-25T12:30:00+01:00",
+   "tipo": "reel",
+   "media": ["media/s52/video3_terraza-dictado.mp4"],
+   "portada_ms": 2000,
+   "texto": "La terraza, con luz para Nochevieja: el presupuesto, dictado allí mismo ⚡\n\n“Cuatro luminarias estancas, un detector de movimiento, doce metros de tubo en superficie y doce de línea de alumbrado, en la terraza” → cuatro partidas de tu banco de precios, con su zona. Las revisas y las añades.\n\nPide los precios y plantillas de electricidad en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/electricistas/\n\n#electricista #instalacioneselectricas #iluminacion #presupuestos"
+  },
+  {
+   "id": "s52-carrusel2-croquis-conductos",
+   "fecha": "2026-12-27T19:30:00+01:00",
+   "tipo": "carrusel",
+   "media": ["media/s52/2-croquis-conductos-01.jpg", "media/s52/2-croquis-conductos-02.jpg", "media/s52/2-croquis-conductos-03.jpg", "media/s52/2-croquis-conductos-04.jpg", "media/s52/2-croquis-conductos-05.jpg", "media/s52/2-croquis-conductos-06.jpg", "media/s52/2-croquis-conductos-07.jpg"],
+   "texto": "Aire por conductos: 4 cosas que dibujar antes de dar precio ❄️\n\nDónde va la máquina, por dónde va el conducto, una marca por rejilla, y el desagüe y la unidad exterior. En el croquis, no en la memoria.\n\n¿Qué más apuntas tú? 👇\n\nGuárdalo. Gratis, enlace en la bio. Pide los precios y plantillas de climatización en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/climatizacion/\n\n#frigorista #climatizacion #aireacondicionado #conductos #presupuestos"
+  },
+  {
+   "id": "s52-reel4-precios-2027",
+   "fecha": "2026-12-28T19:30:00+01:00",
+   "tipo": "reel",
+   "media": ["media/s52/video4_precios-2027.mp4"],
+   "portada_ms": 2000,
+   "texto": "¿Subes precios en enero? No los toques uno a uno 📈\n\nUn porcentaje, todo o una categoría, y deshacer si te pasas. Las plantillas de trabajo se actualizan solas. Los precios que trae son orientativos: pon siempre los tuyos.\n\nGratis, enlace en la bio 👆\n\n#electricista #fontanero #frigorista #presupuestos"
+  }
+ ]
+}

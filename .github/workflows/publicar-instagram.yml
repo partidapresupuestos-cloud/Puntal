@@ -1,0 +1,49 @@
+name: Publicar en Instagram
+
+# Publica gratis en Instagram (API oficial) lo que haya en tools/publicar/calendario/*.json.
+# Horas en UTC: cubren las 12:30 y las 19:30 de Madrid en invierno y en verano.
+on:
+  schedule:
+    - cron: "35,55 10,11,17,18 * * *"
+    - cron: "20 6 * * 1"   # lunes: renueva el token
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "publicar, prueba (solo comprueba) o renovar (alarga el token)"
+        default: "prueba"
+        type: choice
+        options: [prueba, publicar, renovar]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Publicar lo que toca
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          ARGS=""
+          if [ "${{ github.event.schedule }}" = "20 6 * * 1" ] || [ "${{ inputs.modo }}" = "renovar" ]; then ARGS="--renovar"; fi
+          if [ "${{ inputs.modo }}" = "prueba" ]; then ARGS="--prueba"; fi
+          node tools/publicar/publicar.js $ARGS
+      - name: Guardar el estado
+        if: always()
+        run: |
+          git config user.name "puntal-publicador"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/publicar/estado.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Estado de publicación en Instagram"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
