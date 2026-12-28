@@ -1,0 +1,54 @@
+{
+ "semana": "2026-53",
+ "nota": "Solo Instagram. Lo que va por Metricool (reels del 2 y el 3 de enero, carrusel del 4) no se repite aquí.",
+ "publicaciones": [
+  {
+   "id": "s53-carrusel3-pendientes",
+   "fecha": "2026-12-29T19:30:00+01:00",
+   "tipo": "carrusel",
+   "media": [
+    "media/s53/3-pendientes-01.jpg",
+    "media/s53/3-pendientes-02.jpg",
+    "media/s53/3-pendientes-03.jpg",
+    "media/s53/3-pendientes-04.jpg",
+    "media/s53/3-pendientes-05.jpg"
+   ],
+   "texto": "¿Y los presupuestos que mandaste antes de fiestas? 📩\n\nMuchos no son un no: se quedaron en el móvil del cliente. Puntal te los enseña al abrir (enviados hace 7 días o más y sin respuesta), con el mensaje de seguimiento ya escrito para copiar o mandar por WhatsApp.\n\n¿Cuántos tienes pendientes? 👇\n\nGratis, enlace en la bio. Pide los precios y plantillas de tu oficio en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/guias/\n\n#electricista #fontanero #frigorista #presupuestos #autonomos"
+  },
+  {
+   "id": "s53-reel4-reforma-dictado",
+   "fecha": "2026-12-30T19:30:00+01:00",
+   "tipo": "reel",
+   "media": [
+    "media/s53/video4_reforma-dictado.mp4"
+   ],
+   "portada_ms": 2000,
+   "texto": "Piso antiguo, instalación nueva: el presupuesto, dictado en la visita ⚡\n\n“Un cuadro de nueve circuitos, una toma de tierra con pica, el desmontaje de la instalación existente, un boletín y legalización” → cuatro partidas de tu banco de precios. Las revisas y las añades. Y el boletín, que no se olvida.\n\nPide los precios y plantillas de electricidad en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/electricistas/\n\n#electricista #reformaelectrica #instalacioneselectricas #presupuestos"
+  },
+  {
+   "id": "s53-carrusel2-bomba-calor",
+   "fecha": "2026-12-31T12:30:00+01:00",
+   "tipo": "carrusel",
+   "media": [
+    "media/s53/2-bomba-calor-01.jpg",
+    "media/s53/2-bomba-calor-02.jpg",
+    "media/s53/2-bomba-calor-03.jpg",
+    "media/s53/2-bomba-calor-04.jpg",
+    "media/s53/2-bomba-calor-05.jpg",
+    "media/s53/2-bomba-calor-06.jpg",
+    "media/s53/2-bomba-calor-07.jpg"
+   ],
+   "texto": "“El aire no calienta”: 4 cosas que mirar antes de dar precio ❄️\n\nFiltros y baterías, la fuga antes de cargar, los kilos por escrito y la unidad exterior. Y el presupuesto, dictado delante del split.\n\n¿Qué es lo primero que miras tú? 👇\n\nGuárdalo. Gratis, enlace en la bio. Pide los precios y plantillas de climatización en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/climatizacion/\n\n#frigorista #climatizacion #bombadecalor #aireacondicionado #presupuestos"
+  },
+  {
+   "id": "s53-reel3-pendientes",
+   "fecha": "2027-01-01T19:30:00+01:00",
+   "tipo": "reel",
+   "media": [
+    "media/s53/video3_pendientes-enero.mp4"
+   ],
+   "portada_ms": 2000,
+   "texto": "Año nuevo: ¿y los presupuestos de antes de fiestas? 📩\n\nAl abrir Puntal, en Resumen, los enviados hace 7 días o más y sin respuesta. El mensaje de seguimiento, ya escrito: copiar o WhatsApp. Aceptado o rechazado, en un toque.\n\nGratis, enlace en la bio 👆\n\n#electricista #fontanero #frigorista #presupuestos #autonomos"
+  }
+ ]
+}

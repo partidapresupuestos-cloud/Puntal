@@ -1,0 +1,29 @@
+{
+ "semana": "2026-53",
+ "carruseles": {
+  "1-dictar-reforma": [
+   {"center": false, "html": "<div class=\"eb\">Dictar partidas · Electricistas</div><h1>Piso antiguo, instalación nueva: <em>dicta la reforma</em></h1><p>Lo dices en la visita. Salen las partidas de tu banco de precios.</p><div class=\"phone\"><img src=\"img/phone-dictar-reforma.png\"></div>"},
+   {"center": true, "html": "<div class=\"eb\">Dilo así</div><h2>“Un cuadro de nueve circuitos, una toma de tierra con pica, el desmontaje de la instalación existente, <em>un boletín y legalización</em>”</h2><p>Cantidad + qué. Separado por comas.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que sale</div><div class=\"calc\"><div><span>→ 1 ud · Cuadro general, vivienda 9 circuitos</span></div><div><span>→ 1 ud · Toma de tierra con pica de cobre 2 m</span></div><div><span>→ 1 pa · Desmontaje de instalación existente</span></div><div><span>→ 1 ud · Boletín y legalización</span></div></div><p>Las revisas, cambias lo que haga falta y las añades al capítulo.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Lo que se olvida</div><h2>Cuatro cosas que <em>no regalar</em></h2><ul><li>Las <b>ayudas de albañilería</b>: quién abre y tapa las rozas.</li><li>El <b>desmontaje</b> de la instalación vieja.</li><li>La <b>toma de tierra</b>, si no hay o no mide bien.</li><li>El <b>boletín</b> (CIE) y su tramitación.</li></ul>"},
+   {"center": false, "html": "<div class=\"eb\">Precio de la semana · orientativo</div>\n<table class=\"tbl\"><tr><td class=\"c\">EL-027</td><td>Toma de tierra con pica de cobre 2 m, conexionado</td><td class=\"n\">95,00</td></tr>\n<tr><td class=\"c\">EL-030</td><td>Desmontaje de instalación eléctrica existente</td><td class=\"n\">150,00</td></tr>\n<tr><td class=\"c\">EL-031</td><td>Certificado de instalación (CIE) y tramitación</td><td class=\"n\">180,00</td></tr></table>\n<h2>La toma de tierra con pica: <em>¿95 € o cuánto?</em></h2><p>¿Cuánto cobras tú en tu zona? <b>Cuéntalo en comentarios.</b></p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Pruébalo en la próxima visita</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Botón Dictar abajo en el editor. Si el móvil no deja dictar, lo escribes.</span></div>\n<p>¿Eres electricista? Pide gratis los <b>precios y plantillas de electricidad</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "2-bomba-calor": [
+   {"center": false, "html": "<div class=\"eb\">Dictar partidas · Frigoristas</div><h1>“El aire no calienta”: <em>4 cosas que mirar</em> antes de dar precio</h1><p>Y el presupuesto, dictado delante del split.</p><div class=\"phone\"><img src=\"img/phone-dictar-bomba.png\"></div>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>Filtros y <em>baterías</em></h2><p>Muchas veces no es el gas. Si es suciedad, es un <b>mantenimiento</b>, no una carga.</p>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>Si falta gas, <em>busca la fuga</em></h2><p>Falta por algún sitio. <b>Prueba de estanqueidad con nitrógeno y vacío</b> antes de cargar.</p>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Los kilos, <em>por escrito</em></h2><p>La carga de refrigerante va <b>por kg</b>. Pon los kilos en el presupuesto, no “recarga”.</p>"},
+   {"center": true, "html": "<div class=\"big\">04</div><h2>La unidad <em>exterior</em></h2><p>Ventilador, desagüe de condensados y soporte. Lo que veas, apúntalo antes de irte.</p>"},
+   {"center": true, "html": "<div class=\"eb\">Dilo así</div><h2>“Una prueba de estanqueidad, <em>dos kilos de carga de refrigerante</em>, un mantenimiento de split y una hora de oficial, en el salón”</h2><p>Salen cuatro partidas de tu banco de precios, con la cantidad y la zona.</p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Pruébalo en la próxima avería</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Botón Dictar abajo en el editor. Si el móvil no deja dictar, lo escribes.</span></div>\n<p>¿Eres frigorista? Pide gratis los <b>precios y plantillas de climatización</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ],
+  "3-pendientes": [
+   {"center": false, "html": "<div class=\"eb\">Enero · Pendientes de respuesta</div><h1>¿Y los presupuestos que mandaste <em>antes de fiestas?</em></h1><p>Muchos no son un no: se quedaron en el móvil del cliente.</p><div class=\"phone\"><img src=\"img/phone-pendientes.png\"></div>"},
+   {"center": true, "html": "<div class=\"big\">01</div><h2>Puntal <em>te los enseña</em></h2><p>Al abrir, en <b>Resumen</b>: los enviados hace 7 días o más y sin respuesta, con el importe.</p>"},
+   {"center": true, "html": "<div class=\"big\">02</div><h2>El mensaje, <em>ya escrito</em></h2><p>Con el número del presupuesto y la obra. <b>Copiar</b> o <b>abrir WhatsApp</b>.</p><div class=\"note\">“Hola, te escribo por el presupuesto P-2026-001. ¿Pudiste verlo? Si quieres ajustar algo, lo vemos.”</div>"},
+   {"center": true, "html": "<div class=\"big\">03</div><h2>Aceptado o rechazado, <em>en un toque</em></h2><p>Y las cifras del Resumen (aceptado, pendiente y tasa de aceptación) salen reales.</p>"},
+   {"center": false, "html": "<div class=\"eb\">Gratis · Sin registros</div><h2>Empieza enero con la lista limpia</h2>\n<div class=\"cta\"><strong>Enlace en la bio</strong><span>Funciona en el móvil y en el ordenador, sin registros.</span></div>\n<p>Pide gratis los <b>precios y plantillas de tu oficio</b>:</p>\n<div class=\"mail\">partida.presupuestos@gmail.com</div>"}
+  ]
+ }
+}
