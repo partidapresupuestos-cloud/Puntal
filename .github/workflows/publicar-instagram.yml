@@ -1,10 +1,11 @@
 name: Publicar en Instagram
 
 # Publica gratis en Instagram (API oficial) lo que haya en tools/publicar/calendario/*.json.
-# Horas en UTC: cubren las 12:30 y las 19:30 de Madrid en invierno y en verano.
+# GitHub se salta muchas ejecuciones programadas y retrasa el resto varias horas. Por eso arranca a menudo y
+# con antelación: si hay algo para las próximas 4 horas, espera y lo publica a su hora. Horas en UTC.
 on:
   schedule:
-    - cron: "35,55 10,11,17,18 * * *"
+    - cron: "17,47 3-19 * * *"
     - cron: "20 6 * * 1"   # lunes: renueva el token
   workflow_dispatch:
     inputs:
@@ -24,12 +25,18 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: Esperar a la próxima publicación
+        if: github.event.schedule != '20 6 * * 1' && (github.event_name == 'schedule' || inputs.modo == 'publicar')
+        run: |
+          S=$(node tools/publicar/espera.js 4)
+          echo "Espera: $S segundos"
+          if [ "$S" -gt 0 ]; then sleep "$S"; git pull --rebase -q; fi
       - name: Publicar lo que toca
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

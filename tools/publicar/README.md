@@ -11,7 +11,7 @@ Desde finales de octubre de 2026 Meta ya no ofrece a las apps nuevas la "Configu
 5. Prueba: https://github.com/partidapresupuestos-cloud/Puntal/actions/workflows/publicar-instagram.yml → **Run workflow** → modo `prueba`. Si sale en verde y `estado.json` dice `"token": "ok (@puntalapp)"`, ya está.
 
 ## Cada semana
-El departamento de marketing añade `calendario/semana-AAAA-SS.json` con las publicaciones de Instagram que no van por Metricool. El robot se ejecuta hacia las 12:30 y las 19:30 (hora de Madrid) y publica lo que ya toca (puede tardar hasta media hora). Lo que lleve más de 12 horas de retraso no se publica.
+El departamento de marketing añade `calendario/semana-AAAA-SS.json` con las publicaciones de Instagram que no van por Metricool. El robot arranca varias veces al día; si hay algo para las próximas 4 horas, espera y lo publica a su hora. GitHub puede retrasar los arranques, así que alguna publicación puede salir más tarde. Lo que lleve más de 12 horas de retraso no se publica.
 
 ## El token
 La duración la fija Meta al generarlo; mírala en ese momento. El robot no puede alargar los del inicio de sesión unificado. Si caduca o se anula, `estado.json` pasa a decir `"token": "error: …"`: repite los pasos 3 y 4. Los identificadores antiguos (inicio de sesión de Instagram, 60 días) siguen funcionando y esos sí se alargan los lunes (`token_caduca`, `token_aviso`).
