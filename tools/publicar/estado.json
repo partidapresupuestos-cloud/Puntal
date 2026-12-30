@@ -1,6 +1,12 @@
 {
  "publicado": {},
  "errores": {},
- "caducado": {},
- "token": "falta: añade el secreto IG_TOKEN en GitHub"
+ "caducado": {
+  "s52-carrusel3-precios-2027": "2026-12-24T12:30:00+01:00",
+  "s52-reel3-terraza-dictado": "2026-12-25T12:30:00+01:00",
+  "s52-carrusel2-croquis-conductos": "2026-12-27T19:30:00+01:00",
+  "s52-reel4-precios-2027": "2026-12-28T19:30:00+01:00",
+  "s53-carrusel3-pendientes": "2026-12-29T19:30:00+01:00"
+ },
+ "token": "ok (@puntalapp)"
 }
