@@ -1,13 +1,16 @@
 // Publica en Instagram lo que toca según tools/publicar/calendario/*.json, con la API oficial de Instagram (gratis).
 // Lo ejecuta GitHub Actions (.github/workflows/publicar-instagram.yml). Necesita el secreto IG_TOKEN
-// (token de "API de Instagram con inicio de sesión de Instagram"). Sin token, no hace nada.
+// (identificador de "API de Instagram con inicio de sesión unificado", el sistema de Meta para apps nuevas desde
+// finales de octubre de 2026). También acepta los antiguos de "inicio de sesión de Instagram". Sin token, no hace nada.
 // Uso local: IG_TOKEN=... node tools/publicar/publicar.js [--prueba] [--renovar]
 const fs = require('fs'), path = require('path');
 const RAIZ = path.resolve(__dirname, '../..');
 const DIR_CAL = path.join(__dirname, 'calendario');
 const F_ESTADO = path.join(__dirname, 'estado.json');
-const HOST = process.env.IG_HOST || 'https://graph.instagram.com';
-const VER = process.env.IG_VERSION || 'v23.0';
+let HOST = process.env.IG_HOST || 'https://graph.facebook.com';
+const HOST_ANTIGUO = 'https://graph.instagram.com';
+const CUENTA = (process.env.IG_CUENTA || 'puntalapp').toLowerCase(); // solo se publica en esta cuenta
+const VER = process.env.IG_VERSION || 'v27.0';
 const TOKEN = (process.env.IG_TOKEN || '').trim();
 const PRUEBA = process.argv.includes('--prueba');
 const RENOVAR = process.argv.includes('--renovar');
@@ -40,6 +43,25 @@ async function urlPublica(rel) {
       if (r.ok && (/^video\//.test(t) || /^image\//.test(t) || base === RAW)) return base + rel; } catch {}
   }
   throw new Error('No encuentro el archivo publicado: ' + rel);
+}
+
+// Devuelve { id, username } de la cuenta de Instagram a la que da acceso el token.
+async function cuenta() {
+  let error;
+  try {
+    const { data = [] } = await api('GET', 'me/assigned_instagram_accounts', { fields: 'id,username' });
+    const c = data.find((x) => (x.username || '').toLowerCase() === CUENTA);
+    if (c) return c;
+    error = new Error(`el identificador no da acceso a @${CUENTA}`);
+  } catch (e) { error = e; }
+  if (process.env.IG_HOST) throw error;
+  // Identificador antiguo (inicio de sesión de Instagram): otra dirección y otra consulta.
+  const nuevo = HOST; HOST = HOST_ANTIGUO;
+  try {
+    const me = await api('GET', 'me', { fields: 'user_id,username' });
+    if ((me.username || '').toLowerCase() === CUENTA) return { id: me.user_id || me.id, username: me.username };
+  } catch {}
+  HOST = nuevo; throw error;
 }
 
 async function esperar(contenedor, maxMin) {
@@ -78,10 +100,11 @@ async function publicar(ig, p) {
 (async () => {
   if (!TOKEN) { estado.token = 'falta: añade el secreto IG_TOKEN en GitHub'; log(estado.token); guardar(); return; }
   let ig;
-  try { const me = await api('GET', 'me', { fields: 'user_id,username' }); ig = me.user_id || me.id; estado.token = `ok (@${me.username})`; }
+  try { const c = await cuenta(); ig = c.id; estado.token = `ok (@${c.username})`; }
   catch (e) { estado.token = 'error: ' + e.message; log('Token no válido:', e.message); guardar(); process.exitCode = 1; return; }
 
-  if (RENOVAR) { // alarga el token 60 días más (el token tiene que tener al menos 24 h)
+  if (RENOVAR && HOST !== HOST_ANTIGUO) log('Los identificadores del inicio de sesión unificado no se renuevan aquí');
+  else if (RENOVAR) { // alarga el token 60 días más (el token tiene que tener al menos 24 h)
     try { const r = await (await fetch(`${HOST}/refresh_access_token?grant_type=ig_refresh_token&access_token=${encodeURIComponent(TOKEN)}`)).json();
       if (r.error) throw new Error(r.error.message);
       const caduca = new Date(Date.now() + (r.expires_in || 0) * 1000).toISOString().slice(0, 10);
