@@ -20,7 +20,8 @@ Hace falta Playwright (Node) con Chromium y ffmpeg.
    - Ayudantes: `setup()` (app limpia con datos de ejemplo), `cap(html)` texto superior, `card(html)` tarjeta a pantalla completa, `uncard()`, `see(selector)`, `tap(selector)` toque con círculo, `type(selector, texto, ms)`, `wait(ms)`, `A('código')` ejecuta código dentro de la app (`go("banco")`, `ACTS.nuevo()`, `importPacks(csv)`…), `END` tarjeta final con la llamada a la acción.
    - 15-30 segundos. Termina siempre con `card(END); await wait(4200);`.
    - Solo datos de ejemplo ("Instalaciones Ejemplo", "Cliente de ejemplo").
-2. `node tools/video/record.js semana-AAAA-SS 1 media/sSS/video1_tema.mp4` (uno por vídeo). Sale con pista de audio en silencio: la música se añade al publicar.
+2. `node tools/video/record.js semana-AAAA-SS 1 media/sSS/video1_tema.mp4` (uno por vídeo). Sale con pista de audio en silencio.
+3. Música propia (sin derechos de terceros) metida en el archivo, para TikTok y para el publicador de GitHub, que no pueden añadir música: `python3 tools/video/musica.py media/sSS/video1_tema.mp4 media/sSS/tiktok1_tema.mp4 calma` (estilos: calma, animo, noche). Para los reels de Instagram que van por Metricool con música del catálogo, usa el `videoN` sin música.
 
 ## Publicar
 Sube `media/sSS/` a `main`. Para Metricool usa los enlaces directos:

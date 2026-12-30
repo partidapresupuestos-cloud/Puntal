@@ -289,19 +289,20 @@ footer .in { padding-block: 28px; display: flex; flex-wrap: wrap; gap: 8px 24px;
 <section class="s" id="contacto"><div class="in contact">
   <p class="eyebrow">Contacto</p>
   <h2>Pide las plantillas completas</h2>
-  <p class="lead">Escríbenos con tu oficio y tu zona, y te enviamos gratis los paquetes de precios y las plantillas de trabajo de electricidad, fontanería y climatización. Si además nos dices qué le falta a Puntal, mejor.</p>
+  <p class="lead">Déjanos tu correo y tu oficio, y te enviamos gratis los paquetes de precios y las plantillas de trabajo de electricidad, fontanería y climatización. Sin llamadas ni compromiso.</p>
   <form class="form" id="pide">
-    <div class="row2"><label>Nombre<input name="nombre" autocomplete="name" required></label>
-      <label>Oficio<select name="oficio"><option>Electricista</option><option>Fontanero</option><option>Climatización</option><option>Varios oficios</option><option>Otro</option></select></label></div>
-    <div class="row2"><label>Provincia o zona<input name="zona" placeholder="Ej.: Girona"></label>
-      <label>Presupuestos al mes (aprox.)<select name="pm"><option>Menos de 5</option><option>5 a 15</option><option>16 a 40</option><option>Más de 40</option></select></label></div>
+    <div class="row2"><label>Tu correo<input name="email" type="email" autocomplete="email" required placeholder="nombre@correo.com"></label>
+      <label>Nombre (opcional)<input name="nombre" autocomplete="name"></label></div>
+    <div class="row2">
+      <label>Oficio<select name="oficio"><option>Electricista</option><option>Fontanero</option><option>Climatización</option><option>Varios oficios</option><option>Otro</option></select></label>
+      <label>Provincia o zona (opcional)<input name="zona" placeholder="Ej.: Girona"></label></div>
     <label>¿Qué le falta a Puntal? (opcional)<textarea name="falta" rows="3"></textarea></label>
     <label class="chk"><input type="checkbox" name="avisos"><span>Quiero recibir un aviso cuando se actualicen los precios y plantillas.</span></label>
-    <div class="cta-row"><button class="btn primary" type="submit">Preparar el correo</button></div>
-    <p class="mini">Se abrirá tu programa de correo con el mensaje ya escrito; solo tienes que enviarlo.</p>
+    <div class="cta-row"><button class="btn primary" type="submit" id="pide-btn">Quiero los precios y plantillas</button></div>
+    <p class="mini" id="pide-msg">Te llegan a tu correo, normalmente en menos de 24 horas.</p>
   </form>
   <div class="mail"><code id="mail">partida.presupuestos@gmail.com</code><button class="btn ghost" type="button" id="copy">Copiar dirección</button></div>
-  <p style="color:var(--muted);font-size:15px">Usaremos tu correo solo para enviarte los paquetes y avisarte de sus actualizaciones. Puedes pedir la baja cuando quieras respondiendo a cualquier correo.</p>
+  <p style="color:var(--muted);font-size:15px">Usaremos tu correo solo para enviarte los paquetes y, si lo marcas, avisarte de sus actualizaciones. El formulario se envía a partida.presupuestos@gmail.com a través del servicio FormSubmit. Puedes pedir la baja cuando quieras respondiendo a cualquier correo.</p>
 </div></section>
 
 <footer><div class="in"><span>Puntal · Presupuestos y mediciones para instaladores</span><nav class="links" aria-label="Más páginas"><a href="electricistas/">Electricistas</a><a href="fontaneros/">Fontaneros</a><a href="climatizacion/">Climatización</a><a href="calculadoras/">Calculadoras</a><a href="guias/">Guías</a><a href="novedades/">Novedades</a><a href="ca/" lang="ca">Català</a></nav><span>Contacto: partida.presupuestos@gmail.com</span></div></footer>
@@ -314,10 +315,18 @@ footer .in { padding-block: 28px; display: flex; flex-wrap: wrap; gap: 8px 24px;
   const show = (m) => { t.textContent = m; t.hidden = false; clearTimeout(timer); timer = setTimeout(() => { t.hidden = true; }, 2200); };
   const fallback = () => { const r = document.createRange(); r.selectNodeContents(mail); const s = getSelection(); s.removeAllRanges(); s.addRange(r); show("Dirección seleccionada: cópiala con Ctrl+C"); };
   const f = document.getElementById("pide");
-  if (f) f.addEventListener("submit", (e) => {
-    e.preventDefault(); const d = new FormData(f);
-    const body = `Hola, quiero los paquetes de precios y plantillas de trabajo de Puntal.\n\nNombre: ${d.get("nombre")}\nOficio: ${d.get("oficio")}\nZona: ${d.get("zona") || "-"}\nPresupuestos al mes: ${d.get("pm")}\nAvisos de actualizaciones: ${d.get("avisos") ? "Sí" : "No"}\n\n¿Qué le falta a Puntal?\n${d.get("falta") || "-"}`;
-    location.href = `mailto:${mail.textContent.trim()}?subject=${encodeURIComponent("Quiero las plantillas de Puntal")}&body=${encodeURIComponent(body)}`;
+  if (f) f.addEventListener("submit", async (e) => {
+    e.preventDefault(); const d = new FormData(f), b = document.getElementById("pide-btn"), m = document.getElementById("pide-msg");
+    const body = `Hola, quiero los paquetes de precios y plantillas de trabajo de Puntal.\n\nCorreo: ${d.get("email")}\nNombre: ${d.get("nombre") || "-"}\nOficio: ${d.get("oficio")}\nZona: ${d.get("zona") || "-"}\nAvisos de actualizaciones: ${d.get("avisos") ? "Sí" : "No"}\n\n¿Qué le falta a Puntal?\n${d.get("falta") || "-"}`;
+    const mailto = () => { location.href = `mailto:${mail.textContent.trim()}?subject=${encodeURIComponent("Quiero las plantillas de Puntal")}&body=${encodeURIComponent(body)}`; };
+    b.disabled = true; b.textContent = "Enviando…";
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/partida.presupuestos@gmail.com", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ _subject: "Puntal · Solicitud de precios y plantillas (web)", _template: "table", _captcha: "false", email: d.get("email"), nombre: d.get("nombre") || "-", oficio: d.get("oficio"), zona: d.get("zona") || "-", avisos: d.get("avisos") ? "Sí" : "No", falta: d.get("falta") || "-", origen: new URLSearchParams(location.search).get("utm_source") || document.referrer || "directo" }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) === "false") throw new Error("envío");
+      f.reset(); b.textContent = "¡Recibido!"; m.textContent = "Te enviamos los precios y plantillas a tu correo en menos de 24 horas. Mira también en spam o promociones."; show("Solicitud enviada");
+    } catch (err) { b.disabled = false; b.textContent = "Quiero los precios y plantillas"; m.textContent = "No se ha podido enviar desde aquí: se abre tu correo con el mensaje ya escrito."; mailto(); }
   });
   btn.addEventListener("click", () => {
     try {

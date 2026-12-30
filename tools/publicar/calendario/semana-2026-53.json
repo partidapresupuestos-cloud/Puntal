@@ -1,6 +1,6 @@
 {
  "semana": "2026-53",
- "nota": "Solo Instagram. Lo que va por Metricool (reels del 2 y el 3 de enero, carrusel del 4) no se repite aquí.",
+ "nota": "Solo Instagram. Por Metricool van los reels del 2 y 3/1 (IG + TikTok) y el TikTok del 4/1; aquí no se repiten. Los reels llevan música propia metida en el archivo (tools/video/musica.py).",
  "publicaciones": [
   {
    "id": "s53-carrusel3-pendientes",
@@ -20,7 +20,7 @@
    "fecha": "2026-12-30T19:30:00+01:00",
    "tipo": "reel",
    "media": [
-    "media/s53/video4_reforma-dictado.mp4"
+    "media/s53/tiktok4_reforma-dictado.mp4"
    ],
    "portada_ms": 2000,
    "texto": "Piso antiguo, instalación nueva: el presupuesto, dictado en la visita ⚡\n\n“Un cuadro de nueve circuitos, una toma de tierra con pica, el desmontaje de la instalación existente, un boletín y legalización” → cuatro partidas de tu banco de precios. Las revisas y las añades. Y el boletín, que no se olvida.\n\nPide los precios y plantillas de electricidad en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/electricistas/\n\n#electricista #reformaelectrica #instalacioneselectricas #presupuestos"
@@ -45,10 +45,24 @@
    "fecha": "2027-01-01T19:30:00+01:00",
    "tipo": "reel",
    "media": [
-    "media/s53/video3_pendientes-enero.mp4"
+    "media/s53/tiktok3_pendientes-enero.mp4"
    ],
    "portada_ms": 2000,
    "texto": "Año nuevo: ¿y los presupuestos de antes de fiestas? 📩\n\nAl abrir Puntal, en Resumen, los enviados hace 7 días o más y sin respuesta. El mensaje de seguimiento, ya escrito: copiar o WhatsApp. Aceptado o rechazado, en un toque.\n\nGratis, enlace en la bio 👆\n\n#electricista #fontanero #frigorista #presupuestos #autonomos"
+  },
+  {
+   "id": "s53-carrusel1-dictar-reforma",
+   "fecha": "2027-01-04T19:30:00+01:00",
+   "tipo": "carrusel",
+   "media": [
+    "media/s53/1-dictar-reforma-01.jpg",
+    "media/s53/1-dictar-reforma-02.jpg",
+    "media/s53/1-dictar-reforma-03.jpg",
+    "media/s53/1-dictar-reforma-04.jpg",
+    "media/s53/1-dictar-reforma-05.jpg",
+    "media/s53/1-dictar-reforma-06.jpg"
+   ],
+   "texto": "Piso antiguo, instalación nueva: dicta la reforma ⚡\n\nLa frase para dictarla, lo que sale y cuatro cosas que no hay que regalar. Y el precio de la semana: la toma de tierra con pica, 95 € orientativos.\n\n¿Cuánto cobras tú en tu zona? 👇\n\nGuárdalo. Gratis, enlace en la bio. Pide los precios y plantillas de electricidad en la web (formulario de un minuto) o en partida.presupuestos@gmail.com\n👉 partidapresupuestos-cloud.github.io/Puntal/#contacto\n\n#electricista #reformaelectrica #instalacioneselectricas #presupuestos #autonomos"
   }
  ]
 }
